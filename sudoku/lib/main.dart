@@ -15,7 +15,7 @@ void setupService() {
   GetIt.instance.registerLazySingleton(() => Dio(
         BaseOptions(
           baseUrl: 'https://api.api-ninjas.com/v1/',
-          headers: {'X-Api-Key': 'cPsZ5ibb5FWQG1iyv2TEVysSoF0IlbhZ4lb6BNXJ'},
+          headers: {'X-Api-Key': ''},
         ),
       )..interceptors.addAll([
           LoggingInterceptor(),
